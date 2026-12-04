@@ -22,6 +22,7 @@ Com `libsdl2-dev` instalado:
 ```bash
 gcc -Wall -Wextra main.c deque.c visual.c -o trabalho_dois -lSDL2
 ./trabalho_dois
+```
 
 ### Windows (MinGW / SDL2 + `SDL2.dll`)
 1. Baixe e extraia o pacote de desenvolvimento SDL2 correspondente ao seu compilador MinGW (32 bits x86 ou 64 bits x64).
@@ -29,3 +30,5 @@ gcc -Wall -Wextra main.c deque.c visual.c -o trabalho_dois -lSDL2
 3. Adicione as *flags* de ligação na ordem correta:
    ```text
    -lmingw32 -lSDL2main -lSDL2
+   ```
+4. Copie o arquivo `SDL2.dll` correspondente para a mesma pasta do executável gerado (`trabalho_dois.exe`).
