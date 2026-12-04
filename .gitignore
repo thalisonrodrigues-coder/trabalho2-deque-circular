@@ -1,0 +1,16 @@
+.# Compilados e objetos (Linux e Windows)
+*.o
+*.obj
+*.exe
+trabalho_dois
+
+# Pastas de build do Code::Blocks / IDEs
+bin/
+obj/
+.vscode/
+
+# Ficheiros temporários do sistema / editores
+*.layout
+*.depend
+*~
+.DS_Store
